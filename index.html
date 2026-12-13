@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NASRO FG | حلول برمجية وتطبيقات سطح المكتب</title>
+  <title>NASRO FG | برنامج الميزان الذهبي لإدارة مكاتب المحاماة</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -22,8 +22,8 @@
         <a href="#more-apps" class="hover:text-amber-400 transition">برامج أخرى</a>
         <a href="#contact" class="hover:text-amber-400 transition">تواصل معنا</a>
       </nav>
-      <a href="#contact" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm px-4 py-2 rounded-lg transition">
-        اطلب نسختك
+      <a href="#download-box" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm px-4 py-2 rounded-lg transition">
+        تحميل البرنامج
       </a>
     </div>
   </header>
@@ -38,23 +38,39 @@
         <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-6">
           برنامج <span class="text-amber-400">الميزان الذهبي</span> لإدارة مكاتب المحاماة باحترافية
         </h1>
-        <p class="text-slate-400 text-lg leading-relaxed mb-8">
+        <p class="text-slate-400 text-lg leading-relaxed mb-6">
           نظام متكامل صُمم خصيصاً لتنظيم الملفات القضائية، الموكلين، الجلسات، والمحاسبة داخل مكتب المحاماة. يعمل محلياً بسرعة وأمان دون الحاجة للاتصال بالإنترنت.
         </p>
-        <div class="flex flex-wrap gap-4">
-          <a href="#contact" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20">
-            حجز نسخة / طلب عرض توضيحي
-          </a>
-          <a href="#features" class="border border-slate-700 hover:border-slate-500 text-slate-200 font-semibold px-6 py-3.5 rounded-xl transition">
-            اكتشف المميزات
-          </a>
+
+        <!-- بطاقة معلومات النسخة وزر التحميل المباشر -->
+        <div id="download-box" class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 mb-6 shadow-xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300 mb-4 pb-3 border-b border-slate-800">
+            <span>الإصدار: <strong class="text-amber-400">v_02.1</strong></span>
+            <span>الحجم: <strong class="text-white">15 MB</strong></span>
+            <span>النظام: <strong class="text-emerald-400">Windows</strong></span>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <!-- استبدل اسم_الملف.exe بالاسم الفعلي للملف المرفوع في المستودع -->
+            <a href="Setup_Mizan_Dahabi_v2.1.exe" download class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20 inline-flex items-center justify-center">
+              تحميل مباشر للبرنامج
+            </a>
+            <a href="#contact" class="border border-slate-700 hover:border-slate-500 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition inline-flex items-center justify-center">
+              طلب تفعيل / استفسار
+            </a>
+          </div>
+          <p class="text-slate-500 text-xs mt-3">
+            ملاحظة: تأكد من مطابقة اسم الملف في الرابط مع اسم الملف المرفوع داخل المستودع (مثلاً <code class="text-slate-300">AlMizan_Dahabi_Setup.exe</code>).
+          </p>
         </div>
       </div>
 
-   <!-- مكان وضع صورة واجهة البرنامج -->
-<div class="flex items-center justify-center">
-  <img src="f28caaa2.png" alt="برنامج الميزان الذهبي لإدارة مكاتب المحاماة" class="w-full h-auto max-w-full rounded-2xl drop-shadow-2xl object-contain transition-transform hover:scale-[1.02] duration-300">
-</div>
+      <!-- مكان وضع صورة واجهة البرنامج -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-2xl">
+        <div class="aspect-video bg-slate-800/70 rounded-xl flex items-center justify-center overflow-hidden">
+          <!-- استبدل f28caaa2.png باسم صورة الواجهة المرفوعة في المستودع -->
+          <img src="f28caaa2.png" alt="واجهة برنامج الميزان الذهبي" class="w-full h-full object-contain rounded-xl" />
+        </div>
       </div>
     </div>
   </section>
@@ -98,11 +114,11 @@
         <!-- بطاقة الميزان الذهبي -->
         <div class="bg-slate-900 border border-amber-500/40 p-6 rounded-2xl flex flex-col justify-between">
           <div>
-            <span class="text-xs bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-md font-semibold">متاح الآن</span>
+            <span class="text-xs bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-md font-semibold">متاح الآن • v_02</span>
             <h3 class="text-xl font-bold mt-3 mb-2">الميزان الذهبي</h3>
-            <p class="text-slate-400 text-sm mb-6">نظام إدارة مكاتب المحاماة والقضايا والملفات على سطح المكتب.</p>
+            <p class="text-slate-400 text-sm mb-6">نظام إدارة مكاتب المحاماة والقضايا والملفات على سطح المكتب (15 MB).</p>
           </div>
-          <a href="#contact" class="text-amber-400 text-sm font-bold hover:underline">طلب الترخيص ←</a>
+          <a href="#download-box" class="text-amber-400 text-sm font-bold hover:underline">تحميل البرنامج ←</a>
         </div>
 
         <!-- قالب جاهز لبرنامج مستقبلي 1 -->
@@ -134,11 +150,10 @@
       <h2 class="text-2xl md:text-3xl font-bold mb-4">هل ترغب في اقتناء نسخة أو طلب تطوير خاص؟</h2>
       <p class="text-slate-400 mb-8">تواصل مباشرة للحصول على نسخة تجريبية، عرض أسعار، أو تفعيل مفتاح الترخيص الخاص بجهازك.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <!-- ضع رقم واتساب الخاص بك مكان 213000000000 -->
+        <!-- احتفظ برقم واتساب الذي عدّلته مسبقاً -->
         <a href="https://wa.me/213661656056?text=السلام%20عليكم،%20أرغب%20في%20الاستفسار%20عن%20برنامج%20الميزان%20الذهبي" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-xl transition">
           تواصل عبر واتساب
         </a>
-        <!-- ضع بريدك الإلكتروني -->
         <a href="mailto:contact@nasrofg.cv" class="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3.5 rounded-xl transition">
           إرسال بريد إلكتروني
         </a>
