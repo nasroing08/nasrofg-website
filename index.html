@@ -16,7 +16,10 @@
   <!-- الشريط العلوي -->
   <header class="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="#" class="text-xl font-extrabold tracking-wide text-amber-400">NASRO <span class="text-white">FG</span></a>
+      <a href="#" class="flex items-center gap-2.5 text-xl font-extrabold tracking-wide text-amber-400">
+        <img src="logo.png" alt="NASRO FG" class="h-9 w-auto rounded-md object-contain" />
+        <span>NASRO <span class="text-white">FG</span></span>
+      </a>
       <nav class="hidden md:flex gap-6 text-sm text-slate-300">
         <a href="#mizan" class="hover:text-amber-400 transition">الميزان الذهبي</a>
         <a href="#features" class="hover:text-amber-400 transition">المميزات</a>
@@ -43,17 +46,29 @@
           نظام متكامل صُمم خصيصاً لتنظيم الملفات القضائية، الموكلين، الجلسات، والمحاسبة داخل مكتب المحاماة. يعمل محلياً بسرعة وأمان دون الحاجة للاتصال بالإنترنت.
         </p>
 
+        <!-- عداد الزوار وعدد التحميلات -->
+        <div class="grid grid-cols-2 gap-4 mb-6">
+          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 text-center">
+            <span class="block text-xs text-slate-400 mb-1">إجمالي زوار الموقع</span>
+            <strong id="visitors-count" class="text-2xl font-extrabold text-white">...</strong>
+          </div>
+          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 text-center">
+            <span class="block text-xs text-slate-400 mb-1">عدد تحميلات البرنامج</span>
+            <strong id="downloads-count" class="text-2xl font-extrabold text-amber-400">...</strong>
+          </div>
+        </div>
+
         <!-- بطاقة معلومات النسخة وزر التحميل المباشر -->
         <div id="download-box" class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 mb-6 shadow-xl">
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300 mb-4 pb-3 border-b border-slate-800">
-            <span>الإصدار: <strong class="text-amber-400">v_02.1</strong></span>
+            <span>الإصدار: <strong class="text-amber-400">v_02</strong></span>
             <span>الحجم: <strong class="text-white">15 MB</strong></span>
             <span>النظام: <strong class="text-emerald-400">Windows</strong></span>
           </div>
 
           <div class="flex flex-wrap gap-3">
-            <!-- استبدل اسم_الملف.exe بالاسم الفعلي للملف المرفوع في المستودع -->
-            <a href="Setup_Mizan_Dahabi_v2.1.exe" download class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20 inline-flex items-center justify-center">
+            <!-- استبدل اسم_الملف.exe بالاسم الفعلي لملف البرنامج المرفوع في المستودع -->
+            <a id="download-btn" href="Setup_Mizan_Dahabi_v2.1.exe" download class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20 inline-flex items-center justify-center">
               تحميل مباشر للبرنامج
             </a>
             <a href="#contact" class="border border-slate-700 hover:border-slate-500 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition inline-flex items-center justify-center">
@@ -63,10 +78,9 @@
         </div>
       </div>
 
-      <!-- مكان وضع صورة واجهة البرنامج -->
+      <!-- صورة واجهة البرنامج -->
       <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-2xl">
         <div class="aspect-video bg-slate-800/70 rounded-xl flex items-center justify-center overflow-hidden">
-          <!-- استبدل f28caaa2.png باسم صورة الواجهة المرفوعة في المستودع -->
           <img src="f28caaa2.png" alt="واجهة برنامج الميزان الذهبي" class="w-full h-full object-contain rounded-xl" />
         </div>
       </div>
@@ -109,7 +123,6 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <!-- بطاقة الميزان الذهبي -->
         <div class="bg-slate-900 border border-amber-500/40 p-6 rounded-2xl flex flex-col justify-between">
           <div>
             <span class="text-xs bg-emerald-500/10 text-emerald-400 px-2.5 py-1 rounded-md font-semibold">متاح الآن • v_02</span>
@@ -119,7 +132,6 @@
           <a href="#download-box" class="text-amber-400 text-sm font-bold hover:underline">تحميل البرنامج ←</a>
         </div>
 
-        <!-- قالب جاهز لبرنامج مستقبلي 1 -->
         <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between">
           <div>
             <span class="text-xs bg-slate-800 text-slate-400 px-2.5 py-1 rounded-md font-semibold">قريباً</span>
@@ -129,7 +141,6 @@
           <span class="text-slate-500 text-sm">قيد الإطلاق</span>
         </div>
 
-        <!-- قالب جاهز لبرنامج مستقبلي 2 -->
         <div class="bg-slate-900/60 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between">
           <div>
             <span class="text-xs bg-slate-800 text-slate-400 px-2.5 py-1 rounded-md font-semibold">قريباً</span>
@@ -162,6 +173,53 @@
   <footer class="py-6 text-center text-slate-500 text-xs border-t border-slate-900">
     © 2026 NASRO FG — جميع الحقوق محفوظة | nasrofg.cv
   </footer>
+
+  <!-- سكربت عداد الزوار (مرة واحدة لكل جلسة) وعداد التحميلات -->
+  <script>
+    const namespace = 'nasrofg-cv';
+    const visitorsEl = document.getElementById('visitors-count');
+    const downloadsEl = document.getElementById('downloads-count');
+    const downloadBtn = document.getElementById('download-btn');
+
+    const alreadyCountedSession = sessionStorage.getItem('nasrofg_visited_session');
+    const visitorEndpoint = alreadyCountedSession
+      ? `https://api.counterapi.dev/v1/${namespace}/visitors`
+      : `https://api.counterapi.dev/v1/${namespace}/visitors/up`;
+
+    fetch(visitorEndpoint)
+      .then(res => res.json())
+      .then(data => {
+        if (!alreadyCountedSession && data && data.count !== undefined) {
+          sessionStorage.setItem('nasrofg_visited_session', '1');
+        }
+        visitorsEl.textContent = data && data.count !== undefined ? data.count : '1';
+      })
+      .catch(() => {
+        visitorsEl.textContent = '—';
+      });
+
+    fetch(`https://api.counterapi.dev/v1/${namespace}/mizan-downloads`)
+      .then(res => res.json())
+      .then(data => {
+        downloadsEl.textContent = data && data.count !== undefined ? data.count : '0';
+      })
+      .catch(() => {
+        downloadsEl.textContent = '—';
+      });
+
+    if (downloadBtn) {
+      downloadBtn.addEventListener('click', () => {
+        fetch(`https://api.counterapi.dev/v1/${namespace}/mizan-downloads/up`, { keepalive: true })
+          .then(res => res.json())
+          .then(data => {
+            if (data && data.count !== undefined) {
+              downloadsEl.textContent = data.count;
+            }
+          })
+          .catch(() => {});
+      });
+    }
+  </script>
 
 </body>
 </html>
