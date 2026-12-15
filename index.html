@@ -46,18 +46,6 @@
           نظام متكامل صُمم خصيصاً لتنظيم الملفات القضائية، الموكلين، الجلسات، والمحاسبة داخل مكتب المحاماة. يعمل محلياً بسرعة وأمان دون الحاجة للاتصال بالإنترنت.
         </p>
 
-        <!-- عداد الزوار وعدد التحميلات -->
-        <div class="grid grid-cols-2 gap-4 mb-6">
-          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 text-center">
-            <span class="block text-xs text-slate-400 mb-1">إجمالي زوار الموقع</span>
-            <strong id="visitors-count" class="text-2xl font-extrabold text-white">...</strong>
-          </div>
-          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 text-center">
-            <span class="block text-xs text-slate-400 mb-1">عدد تحميلات البرنامج</span>
-            <strong id="downloads-count" class="text-2xl font-extrabold text-amber-400">...</strong>
-          </div>
-        </div>
-
         <!-- بطاقة معلومات النسخة وزر التحميل المباشر -->
         <div id="download-box" class="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 mb-6 shadow-xl">
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300 mb-4 pb-3 border-b border-slate-800">
@@ -67,8 +55,7 @@
           </div>
 
           <div class="flex flex-wrap gap-3">
-            <!-- استبدل اسم_الملف.exe بالاسم الفعلي لملف البرنامج المرفوع في المستودع -->
-            <a id="download-btn" href="Setup_Mizan_Dahabi_v2.1.exe" download class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20 inline-flex items-center justify-center">
+            <a href="Setup_Mizan_Dahabi_v2.1.exe" download class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-amber-500/20 inline-flex items-center justify-center">
               تحميل مباشر للبرنامج
             </a>
             <a href="#contact" class="border border-slate-700 hover:border-slate-500 text-slate-200 font-semibold px-5 py-3.5 rounded-xl transition inline-flex items-center justify-center">
@@ -159,7 +146,6 @@
       <h2 class="text-2xl md:text-3xl font-bold mb-4">هل ترغب في اقتناء نسخة أو طلب تطوير خاص؟</h2>
       <p class="text-slate-400 mb-8">تواصل مباشرة للحصول على نسخة تجريبية، عرض أسعار، أو تفعيل مفتاح الترخيص الخاص بجهازك.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <!-- احتفظ برقم واتساب الذي عدّلته مسبقاً -->
         <a href="https://wa.me/213661656056?text=السلام%20عليكم،%20أرغب%20في%20الاستفسار%20عن%20برنامج%20الميزان%20الذهبي" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-xl transition">
           تواصل عبر واتساب
         </a>
@@ -173,53 +159,6 @@
   <footer class="py-6 text-center text-slate-500 text-xs border-t border-slate-900">
     © 2026 NASRO FG — جميع الحقوق محفوظة | nasrofg.cv
   </footer>
-
-  <!-- سكربت عداد الزوار (مرة واحدة لكل جلسة) وعداد التحميلات -->
-  <script>
-    const namespace = 'nasrofg-cv';
-    const visitorsEl = document.getElementById('visitors-count');
-    const downloadsEl = document.getElementById('downloads-count');
-    const downloadBtn = document.getElementById('download-btn');
-
-    const alreadyCountedSession = sessionStorage.getItem('nasrofg_visited_session');
-    const visitorEndpoint = alreadyCountedSession
-      ? `https://api.counterapi.dev/v1/${namespace}/visitors`
-      : `https://api.counterapi.dev/v1/${namespace}/visitors/up`;
-
-    fetch(visitorEndpoint)
-      .then(res => res.json())
-      .then(data => {
-        if (!alreadyCountedSession && data && data.count !== undefined) {
-          sessionStorage.setItem('nasrofg_visited_session', '1');
-        }
-        visitorsEl.textContent = data && data.count !== undefined ? data.count : '1';
-      })
-      .catch(() => {
-        visitorsEl.textContent = '—';
-      });
-
-    fetch(`https://api.counterapi.dev/v1/${namespace}/mizan-downloads`)
-      .then(res => res.json())
-      .then(data => {
-        downloadsEl.textContent = data && data.count !== undefined ? data.count : '0';
-      })
-      .catch(() => {
-        downloadsEl.textContent = '—';
-      });
-
-    if (downloadBtn) {
-      downloadBtn.addEventListener('click', () => {
-        fetch(`https://api.counterapi.dev/v1/${namespace}/mizan-downloads/up`, { keepalive: true })
-          .then(res => res.json())
-          .then(data => {
-            if (data && data.count !== undefined) {
-              downloadsEl.textContent = data.count;
-            }
-          })
-          .catch(() => {});
-      });
-    }
-  </script>
 
 </body>
 </html>
